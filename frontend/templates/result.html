@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Prediction Result</h2>
+<p>The predicted class for the uploaded image is: <strong>{{ predicted_class }}</strong></p>
+<a href="{{ url_for('upload') }}">Upload Another Image</a>
+{% endblock %}

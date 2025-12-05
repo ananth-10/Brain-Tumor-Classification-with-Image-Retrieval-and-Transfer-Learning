@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Brain Tumor Classification</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Brain Tumor Classification</h1>
+        <p>This application allows you to classify brain tumors using a machine learning model.</p>
+        <p>Please <a href="{{ url_for('login') }}">login</a> or <a href="{{ url_for('register') }}">register</a> to continue.</p>
+    </div>
+</body>
+</html>
